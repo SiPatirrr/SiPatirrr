@@ -115,7 +115,7 @@ Interests: Game Development, Web Development, Linux & Hardware.
 |---------|-------------|------|
 | **Petualangan Si Merah** | A small game project developed using Unity and C#. | [Show](https://github.com/SiPatirrr/PetualanganSiMerah) |
 | **Horror Game** | A horror game project developed using Unity. | Coming Soon |
-| **Home Server** | A personal home server running Armbian on an Android TV Box, using Samba and Tailscale. | Coming Soon |
+| **Home Server** | A personal home server running Armbian on an Android TV Box, using Samba and Tailscale. | - |
 
 <br>
 
