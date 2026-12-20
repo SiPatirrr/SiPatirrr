@@ -9,17 +9,12 @@
 <h2 align="center">Hey there! <img height="35" alt="Kyubey" src="https://raw.githubusercontent.com/innng/innng/master/assets/kyubey.gif"/></h2>
 
 Fathir here! I'm a vocational high school student from Indonesia, currently learning PHP, JavaScript, and C#. I enjoy exploring software development, especially web development and game development using Unity. I'm still learning and experimenting with different technologies, hoping to create something meaningful in the future.
-
-<br>
 <br>
 
 My hobbies include watching Anime, Reading Manga, Listening to Music, Exploring Technology, and tinkering with Hardware!
-
-<br>
 <br>
 
 If you'd like to know more about my projects, feel free to visit my GitHub: [SiPatirrr](https://github.com/SiPatirrr).
-
 <br>
 
 <h2 align="center"> 👨‍💻 About me </h2>
@@ -28,7 +23,7 @@ If you'd like to know more about my projects, feel free to visit my GitHub: [SiP
 fathir@studios: ~/my_readme (main⚡)$ profile
 ```
 
-<img align="left" src="https://media1.tenor.com/m/kEYLt8IbeD0AAAAC/anna-stomp-yanami-anna.gif" width="130px"/>
+<img align="left" src="https://media1.tenor.com/m/Zd1CrbG_mXsAAAAC/anna-yanami-yanami.gif" width="130px"/>
 
 ```csharp
 My Profile
