@@ -39,7 +39,7 @@ WhoamI: Student.
 Languages: PHP, JavaScript & C#
 FavouriteAnime: Tonikaku Kawaii (Fly Me To The Moon).
 Pronouns: He/Him.
-Location: Indonesia, West Java.
+Location: Banten, Indonesia
 FavouriteSong: Surabaya - Crayon Case.
 Hobbies: Playing Games, Watching Anime, Reading Manga, and Listening Music.
 Interests: Game Development, Web Development, Linux & Hardware.
