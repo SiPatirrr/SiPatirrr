@@ -76,20 +76,6 @@ Interests: Game Development, Web Development, Linux & Hardware.
 <br>
 
 <div>
-<h2 align="center"> 🎧 Listening </h2>
-</div>
-
-<div align="center">
-
-![Last.fm](https://lastfm-recently-played.jeffreyca.workers.dev/svg?user=Patirrr&loved=true&show_user=always&header_style=compact_stats&count=10&maxage=60&width=620)
-
-</div>
-
-<br>
-<br>
-<br>
-
-<div>
 <h2 align="center"> 🔎Knowledge📖 </h2>
 </div>
 <div align="center">
