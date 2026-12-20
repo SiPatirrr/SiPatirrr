@@ -67,7 +67,7 @@ Interests: Game Development, Web Development, Linux & Hardware.
 <br>
 <br>
 
-<p align="right"><a href="https://www.youtube.com/watch?v=hzYppoAb_CQ"><img src="https://i.ytimg.com/vi/hzYppoAb_CQ/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCMGildWcVob8YixxxJSplr4NrMsA" width="170" align="left"></a><b><br><br>Surabaya - Crayon Case</b></p>
+<p align="right"><a href="https://www.youtube.com/watch?v=hzYppoAb_CQ"><img src="https://i.ytimg.com/vi/hzYppoAb_CQ/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCMGildWcVob8YixxxJSplr4NrMsA" width="170" align="left"></a><b><br><br>Gravits - Crayon Case</b></p>
 
 </div>
 
