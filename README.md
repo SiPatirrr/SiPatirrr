@@ -35,13 +35,13 @@ My Profile
 -------------------------------
 Host: Fathir Studios
 Username: SiPatirrr
-WhoamI: Student & Developer.
+WhoamI: Student.
 Languages: PHP, JavaScript & C#
-FavouriteAnime: Anime & Manga.
+FavouriteAnime: Tonikaku Kawaii (Fly Me To The Moon).
 Pronouns: He/Him.
 Location: Indonesia, West Java.
 FavouriteSong: Surabaya - Crayon Case.
-Hobbies: Watching Anime, Reading Manga, and Listening Music.
+Hobbies: Playing Games, Watching Anime, Reading Manga, and Listening Music.
 Interests: Game Development, Web Development, Linux & Hardware.
 ```
 
