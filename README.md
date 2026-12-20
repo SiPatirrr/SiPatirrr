@@ -125,7 +125,7 @@ Interests: Game Development, Web Development, Linux & Hardware.
 
 ## **📫 Contact**
 
-<a href="https://github.com/SiPatirrr"><img align="right" width="100" src="img/myLove2.webp" /></a> **You can find me on GitHub and social media:**
+<a href="https://github.com/SiPatirrr"><img align="right" width="100" src="https://media1.tenor.com/m/x78fcatiT0kAAAAd/%E6%95%97%E5%8C%97%E5%A5%B3%E8%A7%92%E5%A4%AA%E5%A4%9A%E4%BA%86-make-heroing-ga-osugiru.gif" /></a> **You can find me on GitHub and social media:**
 
 **GitHub:** [SiPatirrr](https://github.com/SiPatirrr)
 
